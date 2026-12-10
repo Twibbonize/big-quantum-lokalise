@@ -1160,7 +1160,21 @@
     "page_checkout": {
         "loading": {
             "loading": "Ladataan...",
-            "account_update": "Tilisi päivitetään, ja kaikki uudet ominaisuudet avataan."
+            "account_update": "Tilisi päivitetään, ja kaikki uudet ominaisuudet avataan.",
+            "taking_longer": "Tämä kestää tavallista kauemmin",
+            "payment_safe": "Maksusi meni läpi. Emme veloita sinulta tästä tilauksesta kahdesti.",
+            "not_active_title": "Maksu vastaanotettu, Premium ei ole vielä aktiivinen",
+            "not_active_desc": "Emme voineet vielä lisätä sitä tilillesi. Yritä uudelleen tai viimeistele myöhemmin kohdassa Asetukset → Laskutus.",
+            "adding_plan_to": "Lisätään {plan} käyttäjälle {username}",
+            "already_subscribed_desc": "Tililläsi on jo aktiivinen Premium-tilaus toisen maksutavan kautta. Jokaisella tilillä voi olla vain yksi aktiivinen tilaus, joten tätä {store}-ostosta ei voi lisätä.",
+            "google_auto_refund_note": "Google Play hyvittää tämän oston automaattisesti 3 päivän kuluessa.",
+            "google_cancel_note": "Tämä tilaus uusiutuu, kunnes peruutat sen Google Playssa.",
+            "apple_cancel_refund_note": "Tämä tilaus uusiutuu, kunnes peruutat sen. Apple vastaa hyvityspyyntöihin 48 tunnin kuluessa.",
+            "cancel_subscription": "Peruuta tilaus",
+            "request_refund": "Pyydä hyvitystä",
+            "waiting_approval": "Odotetaan perhejaon järjestäjän hyväksyntää. Premium aktivoituu, kun se on hyväksytty.",
+            "payment_pending": "Maksuasi käsitellään vielä. Premium aktivoituu, kun käsittely on valmis.",
+            "belongs_to_other_account": "Tämä {store}-osto kuuluu toiselle Twibbonize-tilille. Viimeistele se kirjautumalla kyseiselle tilille."
         },
         "checkout": {
             "upgrade_to": "Päivitä {plan}",
@@ -1343,7 +1357,8 @@
             "easily": "Poista tai palauta helposti mitä tahansa",
             "drag_area": "Valitse läpinäkyväksi tehtävä alue vetämällä",
             "use_magic_brush": "Käytä Magic Brush -sivellintä",
-            "use_magic_brush_description": "Tämä tarkoittaa, että kehykseesi ei jää reikää. Voit helposti luoda reiän sivelemällä poistettavan alueen. Kokeile nyt Magic Brushilla."
+            "use_magic_brush_description": "Tämä tarkoittaa, että kehykseesi ei jää reikää. Voit helposti luoda reiän sivelemällä poistettavan alueen. Kokeile nyt Magic Brushilla.",
+            "double_tap_area": "Tee alueesta läpinäkyvä kaksoisnapauttamalla sitä"
         },
         "form": {
             "please_fill_in": "täytä kaikki vaaditut kampanjatiedot alla",
@@ -2278,7 +2293,8 @@
             "restore_nothing": "Emme löytäneet aktiivista tilausta tämän laitteen kauppatililtä. Varmista, että olet kirjautuneena sisään Google Play-\/App Store -tilille, jota käytit maksaessasi, ja yritä uudelleen.",
             "extend_12_months": "Jatka 12 kuukautta",
             "revoked": "Kumottu",
-            "once_cancel_plan_immediately": "Kun peruutat, menetät heti pääsyn kaikkiin Premium Creator -ominaisuuksiisi"
+            "once_cancel_plan_immediately": "Kun peruutat, menetät heti pääsyn kaikkiin Premium Creator -ominaisuuksiisi",
+            "pending_purchase_desc": "{store}-maksuasi tilauksesta {plan} ei ole vielä lisätty tilillesi."
         },
         "account": {
             "update_email": "Päivitä sähköposti",
@@ -4867,7 +4883,9 @@
             "subtitle": "Edullisemmat hinnat &; ei tarvitse kirjautua sisään.",
             "continue_download": "Jatka vesileiman kanssa",
             "in_this_article": "Tässä artikkelissa",
-            "enjoy_no_watermark": "Nauti No Watermark Promo -suunnitelmastasi!"
+            "enjoy_no_watermark": "Nauti No Watermark Promo -suunnitelmastasi!",
+            "payment_pending": "Maksuasi vahvistetaan vielä. Lataa sivu uudelleen minuutin kuluttua, niin vesileima poistuu.",
+            "confirming_payment": "Vahvistetaan maksuasi…"
         },
         "countdown": {
             "title": "Poista vesileima -suunnitelmasi päättyy vuonna",
